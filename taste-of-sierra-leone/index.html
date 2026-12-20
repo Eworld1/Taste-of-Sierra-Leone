@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Taste of Sierra Leone</title>
+<meta name="claude:search" content="Website for Taste of Sierra Leone, a restaurant in Freetown. Visitors read the menu, build a food order, book a table and find contact details and opening hours. Deep green and palm-oil orange, with real photographs of cassava leaf, jollof and grilled fish. Also: restaurant site, food ordering page.">
+<meta name="description" content="Home-style Sierra Leonean food in Freetown: cassava leaf, jollof rice, pepper soup and grilled fish. Open every day, 9am to 10pm.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#143d26">
+<link rel="preload" href="fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main-content" id="skip">Skip to content</a>
+<header>
+ <div class="bar">
+  <a class="brand" href="#home" aria-label="Taste of Sierra Leone Restaurant, home">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#143d26"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#f8efdb" stroke-width="1.6"/><path d="M12 23h24v5c0 6-5 9.500-12 9.500S12 34 12 28z" fill="#f0b451"/><path d="M10.500 22.500h27M9 26.500h3M36 26.500h3" stroke="#f0b451" stroke-width="2.600" stroke-linecap="round"/><path d="M19 18.500c-2.500-3 2.500-4.500 0-8M24 18.500c-2.500-3 2.500-4.500 0-8M29 18.500c-2.500-3 2.500-4.500 0-8" fill="none" stroke="#f8efdb" stroke-width="1.900" stroke-linecap="round"/><path d="M14 28.500l2.500-2 2.500 2 2.500-2 2.500 2 2.500-2 2.500 2 2.500-2 2.500 2" fill="none" stroke="#bd3f14" stroke-width="1.700"/></svg>
+   <span>Taste of Sierra Leone<small>Restaurant, Freetown</small></span></a>
+  <nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About Us</a><a href="#menu">Menu</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  <button class="btn bag" type="button" data-open-order>Order <span class="cnt"></span></button>
+  <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3"><path d="M2 7h24M2 14h24M2 21h24"/></svg></button>
+ </div>
+</header>
+
+<main id="main-content">
+<!-- HOME -->
+<div class="view" data-view="home">
+ <section class="hero"><div class="wrap">
+  <div class="txt">
+   <h1 tabindex="-1">The cassava leaf don ready.</h1>
+   <p>Home-style Sierra Leonean cooking in Freetown. Rice and plasas, pepper soup, groundnut soup and fresh fish off the grill.</p>
+   <div class="row"><a class="btn" href="#menu">See the menu</a><a class="btn line" href="#book">Book a table</a></div>
+   <p class="now"><span class="status"></span><span data-d="address-short"></span></p>
+  </div>
+  <div class="pic"><img src="img/hero.webp" width="1188" height="922" alt="Table laid with cassava leaves over rice in a wooden bowl, and a serving bowl of more leaves beside it" fetchpriority="high"></div>
+ </div></section>
+ <div class="cloth"></div>
+ <section class="band palm"><div class="wrap">
+  <div class="head"><h2>Our featured dishes</h2><p>Four plates to start with, if this is your first time at the table.</p></div>
+  <div class="four" id="featured"></div>
+ </div></section>
+ <section class="split bark">
+  <img src="img/pot.webp" width="685" height="921" loading="lazy" alt="Pot of leaf sauce with peppers cooking on an outdoor stove">
+  <div><p class="say">We start cooking early every morning because good food takes time.</p>
+  <p>Leaf sauce cannot be hurried. It wants a heavy pot, a steady fire and somebody watching it. By lunchtime, the cassava leaf don ready, and you will smell it before you sit down.</p>
+  <p><a href="#about">More about our kitchen</a></p></div>
+ </section>
+ <section class="band sand offer" id="offer"><div class="wrap"><div class="big">10%</div><div><h2>off all main dishes this week</h2><p>Mention the offer when you order or when you sit down, and we will take it off your bill.</p></div><a class="btn" href="#menu">View menu</a></div></section>
+ <section class="band"><div class="wrap two">
+  <div><h2>What customers say</h2><p>We only publish words from people who have eaten here and agreed to be quoted.</p></div>
+  <div><div id="reviews"></div><a class="btn line" href="#contact" data-topic="Review">Send us your review</a></div>
+ </div></section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" data-view="about" hidden>
+ <section class="split flip palm"><img src="img/mortar.webp" width="736" height="816" alt="Cassava leaves being pounded in a wooden mortar">
+  <div><h1 tabindex="-1">Food from home, cooked in Freetown.</h1>
+  <p>Taste of Sierra Leone was founded with a simple dream: to bring the rich and authentic flavours of this country to your table. We celebrate our culture, our food and our people in every dish we serve.</p></div></section>
+ <div class="cloth"></div>
+ <section class="band"><div class="wrap two"><h2>Our story is mostly told in pots</h2><div>
+  <p>Ask ten people in this city who makes the best cassava leaf and you will get ten answers. Most of them will be somebody’s mother. That is the standard we cook to.</p>
+  <p>So we keep to the methods people grew up with. Leaves are pounded. Palm oil goes in generously. Fish is bought fresh, and rice is cooked properly, because rice is never just the side dish here.</p>
+  <p>You do not have to dress up, and you do not have to know the menu. Come hungry, ask what is ready, and we will look after you.</p></div></div></section>
+ <section class="band leaf"><div class="wrap two"><h2>Meet our chef</h2><div><p>Our chef brings years of experience and a deep love for Sierra Leonean cuisine. With a passion for fresh ingredients and traditional recipes, he makes sure every meal leaving the kitchen is one he would put in front of his own family.</p><p>If you want less pepper, more sauce or a little extra rice, just say so. He would rather hear it before than after.</p></div></div></section>
+ <section class="band sand"><div class="wrap"><h2>What we hold on to</h2><div class="vals">
+  <div><svg viewBox="0 0 60 60" fill="none" stroke="#bd3f14" stroke-width="3.500" stroke-linecap="round" aria-hidden="true"><path d="M8 28h44c0 14-9 24-22 24S8 42 8 28zM20 19c-4-5 4-7 0-13M30 19c-4-5 4-7 0-13M40 19c-4-5 4-7 0-13"/></svg><h3>Quality</h3><p>Fresh and authentic ingredients. If it is not good today, it is not on the plate today.</p></div>
+  <div><svg viewBox="0 0 60 60" fill="none" stroke="#bd3f14" stroke-width="3.500" stroke-linecap="round" aria-hidden="true"><circle cx="30" cy="30" r="13"/><circle cx="30" cy="30" r="6"/><path d="M30 5v5M30 50v5M5 30h5M50 30h5M12 12l4 4M44 44l4 4M48 12l-4 4M16 44l-4 4"/></svg><h3>Community</h3><p>Food brings people together. There is always space to pull up one more chair.</p></div>
+  <div><svg viewBox="0 0 60 60" fill="none" stroke="#bd3f14" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 55V24M30 40C14 40 8 30 8 18c14 0 22 8 22 22zM30 30c0-14 8-22 22-22 0 14-8 22-22 22z"/></svg><h3>Sustainability</h3><p>We support local farmers, so more of what you spend stays in Sierra Leone.</p></div>
+ </div></div></section>
+</div>
+
+<!-- MENU -->
+<div class="view" data-view="menu" hidden>
+ <section class="top leaf"><div class="wrap"><h1 tabindex="-1">Our menu</h1><p>Freshly prepared, full of flavour. Prices are in Leones (Le, SLE). Not every pot is on every day, so ask what is ready.</p></div></section>
+ <div class="tabs" id="tabs" role="group" aria-label="Show part of the menu"></div>
+ <section class="band"><div class="wrap" id="menulist"></div></section>
+ <section class="band sand"><div class="wrap two"><h2>Before you order</h2><dl class="facts">
+  <div><dt>Pepper</dt><dd>We cook with pepper. Choose “less pepper” in your order, or tell your server.</dd></div>
+  <div><dt>Allergies</dt><dd>Groundnut, fish and dried shrimp are common in Sierra Leonean sauces, sometimes where you do not expect them. Call us about any allergy before you order.</dd></div>
+  <div><dt>Specials</dt><dd>Ask about our daily specials, drinks and desserts: <a class="tel"></a>.</dd></div>
+ </dl></div></section>
+</div>
+
+<!-- SERVICES -->
+<div class="view" data-view="services" hidden>
+ <section class="top palm"><div class="wrap"><h1 tabindex="-1">Eat here, take it home, or feed a crowd</h1><p>More than just a meal. Book a table, have your food delivered, or ask us to cook for your event.</p></div></section>
+ <section class="band" id="book"><div class="wrap two"><div><h2>Reserve a table</h2><p>Book in advance and your table will be waiting. We take bookings for any day between <span data-d="hours"></span>.</p><p>We confirm every booking by phone. Until you hear from us, please treat the table as not yet booked.</p></div>
+  <form id="f-book" data-kind="booking" novalidate>
+   <div><label for="b-name">Your name</label><input id="b-name" name="Name" autocomplete="name" required></div>
+   <div><label for="b-phone">Phone number</label><input id="b-phone" name="Phone" type="tel" autocomplete="tel" required></div>
+   <div><label for="b-date">Date</label><input id="b-date" name="Date" type="date" required></div>
+   <div><label for="b-time">Time</label><select id="b-time" name="Time" required><option value="">Choose a time</option></select></div>
+   <div class="full"><label for="b-guests">How many people?</label><input id="b-guests" name="People" type="number" inputmode="numeric" min="1" max="200" required></div>
+   <div class="full"><label for="b-note">Anything we should know? <span>(optional)</span></label><textarea id="b-note" name="Note"></textarea></div>
+   <div class="full"><button class="btn">Reserve now</button></div>
+  </form></div></section>
+ <section class="band leaf" id="delivery"><div class="wrap"><div class="head"><h2>How ordering works</h2><button class="btn" type="button" data-open-order>Order now</button></div>
+  <ol class="steps"><li><h3>Pick your food</h3><p>Add dishes from the menu and choose how you want them served.</p></li><li><h3>Say where you are</h3><p>Lumley, Aberdeen, Congo Cross or another part of Freetown. Or collect it yourself.</p></li><li><h3>Send it to us</h3><p id="sendhow"></p></li><li><h3>We confirm</h3><p>We agree the total, the delivery fee and the time with you before we cook.</p></li></ol>
+  <dl class="facts" style="margin-top:44px"><div><dt>Delivery area</dt><dd data-d="deliveryArea"></dd></div><div><dt>Delivery fee</dt><dd data-d="deliveryFee"></dd></div></dl></div></section>
+ <section class="split"><img src="img/basin.webp" width="1187" height="788" loading="lazy" alt="Very large bowl of jollof rice, enough for a party"><div><h2>Catering</h2><p>Weddings, naming ceremonies, office lunches, forty-day gatherings. Tell us the date, the number of people and the dishes you have in mind, and we will come back to you with a price.</p><p><a class="btn" href="#contact" data-topic="Catering">Ask about catering</a></p></div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" data-view="contact" hidden>
+ <section class="top leaf"><div class="wrap"><h1 tabindex="-1">Come and find us</h1><p>We would love to hear from you. For anything about today, calling is quickest.</p><div class="row" style="margin-top:26px"><a class="btn telbtn">Call us</a><a class="btn line dir" target="_blank" rel="noopener">Get directions</a></div></div></section>
+ <img class="coast" src="img/coast.webp" width="1187" height="888" alt="Painted fishing canoe on the sand at River Number 2, Freetown Peninsula, with green hills behind">
+ <div class="cloth"></div>
+ <section class="band"><div class="wrap two">
+  <div><h2>Good to know</h2><dl class="facts" style="margin-top:26px">
+   <div><dt>Open</dt><dd>Monday to Sunday, <span data-d="hours"></span><br><b class="status"></b></dd></div>
+   <div><dt>Phone</dt><dd><a class="tel"></a></dd></div>
+   <div id="wa-row" hidden><dt>WhatsApp</dt><dd><a class="wa" target="_blank" rel="noopener"></a></dd></div>
+   <div><dt>Email</dt><dd><a class="mail"></a></dd></div>
+   <div><dt>Address</dt><dd><span data-d="address"></span><br><a class="dir" target="_blank" rel="noopener">Open in Google Maps</a></dd></div>
+   <div><dt>Payment</dt><dd data-d="payment"></dd></div>
+   <div><dt>Parking</dt><dd data-d="parking"></dd></div></dl></div>
+  <div><h2 id="write">Write to us</h2><form id="f-contact" data-kind="message" novalidate style="margin-top:26px">
+   <div><label for="c-name">Your name</label><input id="c-name" name="Name" autocomplete="name" required></div>
+   <div><label for="c-email">Email</label><input id="c-email" name="Email" type="email" autocomplete="email" required></div>
+   <div class="full"><label for="c-topic">What is it about?</label><select id="c-topic" name="About"><option>General question</option><option>Catering</option><option>Delivery</option><option>Review</option><option>Something went wrong</option></select></div>
+   <div class="full"><label for="c-msg">Message</label><textarea id="c-msg" name="Message" required></textarea></div>
+   <div class="full"><button class="btn">Send message</button></div></form></div>
+ </div></section>
+</div>
+</main>
+
+<div class="cloth"></div>
+<footer class="site bark"><div class="wrap"><div class="fg">
+ <div><h3>Taste of Sierra Leone</h3><p data-d="address"></p><p>Open every day, <span data-d="hours"></span></p></div>
+ <ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#menu">Menu</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul>
+ <div><h3>Talk to us</h3><a class="tel"></a><br><a class="mail"></a><div id="social" class="row"></div></div>
+ </div><p class="legal">© 2026 Taste of Sierra Leone Restaurant. All rights reserved.</p><details class="cr"><summary>Photo credits</summary><p>Photos are by the people named here and were not taken in our restaurant. They show the type of dish, so yours may look different. All are cropped.</p><ul id="credits"></ul></details></div></footer>
+
+<div class="mbar" id="mbar" hidden><span id="mtot"></span><button class="btn" type="button" data-open-order>View order</button></div>
+
+<dialog id="order" aria-labelledby="o-h"><div class="dh"><h2 id="o-h">Your order</h2><button type="button" id="o-x" aria-label="Close order">×</button></div>
+ <div class="db"><div id="o-empty"><p>Nothing here yet. Add a dish from the menu, or call us and we will take your order by phone.</p><div class="row" style="margin-top:20px"><button class="btn" type="button" id="o-menu">Go to the menu</button><a class="btn line telbtn">Call to order</a></div></div>
+ <div id="o-full"><div id="o-list"></div><div class="tot"><span>Total</span><span id="o-tot"></span></div><p id="o-note"></p>
+ <form id="f-order" data-kind="order" novalidate>
+  <div><label for="o-name">Your name</label><input id="o-name" name="Name" autocomplete="name" required></div>
+  <div><label for="o-phone">Phone number</label><input id="o-phone" name="Phone" type="tel" autocomplete="tel" required></div>
+  <div class="full"><label for="o-how">How do you want it?</label><select id="o-how" name="For"><option>Collection</option><option>Delivery</option><option>Eating at the restaurant</option></select></div>
+  <div class="full" id="o-areaw" hidden><label for="o-area">Delivery address</label><input id="o-area" name="Deliver to" autocomplete="street-address" placeholder="Area, street and a landmark"></div>
+  <div class="full"><label for="o-msg">Note for the kitchen <span>(optional)</span></label><textarea id="o-msg" name="Note"></textarea></div>
+  <div class="full"><button class="btn" style="width:100%">Prepare my order</button></div></form></div></div></dialog>
+<script src="js/details.js"></script>
+<script src="js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
